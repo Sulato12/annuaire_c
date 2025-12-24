@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1732783512 source:d:\sae dev\sae\main.c
+	<stdio.h>
+	<stdlib.h>
+	"fonctionssae.h"
+
+1732783500 d:\sae dev\sae\fonctionssae.h
+	"structuresae.h"
+
+1732782560 d:\sae dev\sae\structuresae.h
+
+1732783586 source:d:\sae dev\sae\fonctionssae.c
+	<stdio.h>
+	<stdlib.h>
+	"fonctionssae.h"
+
