@@ -498,10 +498,10 @@ int menu_recherche(CLIENT liste[]){
         trouve = 1 ;
         i = -1 ;
         break ;
-    }
-        default :
+    default :
         printf("Erreur de saisie\n");
         break ;
+    }
     }
     if(i >= 0)
         affiche(liste, i, i);
